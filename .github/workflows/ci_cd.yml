@@ -28,6 +28,11 @@ jobs:
       - name: Lancer les tests
         run: pytest -q              # un test faux = job rouge
 
+      - name: Vérifier le style avec flake8
+        run: |
+          pip install flake8
+          flake8 app.py --max-line-length=88
+
   # JOB 2 : build Docker, seulement si "test" réussit
   build:
     needs: test
