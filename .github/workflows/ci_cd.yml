@@ -3,10 +3,11 @@ name: CI/CD Pipeline
 
 # Déclencheurs : push ou pull request vers main
 on:
-  push:
-    branches: [ main ]
-  pull_request:
-    branches: [ main ]
+  # push:
+  #   branches: [ main ]
+  # pull_request:
+  #   branches: [ main ]
+  workflow_dispatch:
 
 jobs:
   # JOB 1 : tests
